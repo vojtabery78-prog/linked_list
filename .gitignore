@@ -1,2 +1,7 @@
 *.o
 *.exe
+*.info
+*.gcno
+*.gcda
+coverage_report
+lint_report

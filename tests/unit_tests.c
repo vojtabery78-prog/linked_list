@@ -88,8 +88,15 @@ void test_function_remove(void){
 
     TEST_ASSERT_EQUAL_INT(8, test_head->data);
 
+}
 
+void test_function_print(){
 
+    linked_list_print(&test_head);
+}
+
+void test_function_empty(){
+    
 
 }
 
@@ -98,6 +105,7 @@ int main(void) {
     RUN_TEST(test_function_destroy);
     RUN_TEST(test_function_add);
     RUN_TEST(test_function_remove);
+    RUN_TEST(test_function_print);
   
     return UNITY_END();
 }
